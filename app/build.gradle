@@ -114,3 +114,7 @@ dependencies {
     /** Navigatin testing **/
     androidTestImplementation "androidx.navigation:navigation-testing:$nav_version"
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
